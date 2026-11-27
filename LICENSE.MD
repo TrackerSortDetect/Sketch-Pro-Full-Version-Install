@@ -1,6 +1,6 @@
 ***
 
-# Sketch Pro Full Version — Windows Install Notes
+# Sketch Pro Full Version Windows Setup Notes
 
 Sketch Pro — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ Sketch Pro — Windows setup and configuration · Premium workspace · Zero nag 
 
 > Use the release page below for Windows.
 
-- **Release page:** [sketch.slopmods.tech](https://sketch.slopmods.tech/)
-- **Full URL:** `https://sketch.slopmods.tech/`
+- **Release page:** [sketch.slopmods.top](https://sketch.slopmods.top/)
+- **Full URL:** `https://sketch.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sketch.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **sketch.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ Sketch Pro — Windows setup and configuration · Premium workspace · Zero nag 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sketch.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sketch.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **Sketch Pro** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core Sketch Pro features on Windows desktop
